@@ -38,6 +38,7 @@
     align-self: end;
     margin-bottom: 3vw;
     z-index: 3;
+    margin-left: 0.6vw;
 }
 .th-sp2 {
     width: 6.9%;
@@ -49,6 +50,7 @@
     justify-self: right;
     margin-top: 3vw;
     z-index: 3;
+    margin-right: 0.55vw;
 }
 .th-orb {
     width: 40%;
@@ -60,7 +62,7 @@
     justify-self: right;
     opacity: 0.5;
     z-index: 1;
-    margin-top: -3vw;
+    margin-top: -1vw;
     margin-right: 3vw;
 }
 .th-tfl {
