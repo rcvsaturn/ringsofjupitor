@@ -55,7 +55,7 @@
     aspect-ratio: 1 / 1;
     background: var(--color);
     mask: url(https://iili.io/B4eFJXR.md.png) center / cover;
-    -webkit-mask: url(https://iili.io/B4kcqBV.png) center / cover;
+    -webkit-mask: url(https://iili.io/B4eFJXR.md.png) center / cover;
     grid-area: 1 / 2 / 3 / 4;
     justify-self: right;
     opacity: 0.5;
